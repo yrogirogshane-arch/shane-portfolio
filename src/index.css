@@ -1,0 +1,62 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+}
+
+/* Centered column like the instructor's */
+.container {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar: plain, name left, links right */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  background: none;
+  color: #222;
+}
+.logo { margin: 0; font-size: 0.95rem; }
+.nav-links a {
+  color: #222;
+  text-decoration: underline;
+  margin-left: 14px;
+  font-size: 0.85rem;
+}
+.nav-links a.active {
+  color: #222;
+  font-weight: 700;
+  border-bottom: none;
+}
+
+/* Page content */
+.content { flex: 1; padding: 24px 0; max-width: none; margin: 0; width: 100%; }
+.content h1 { font-size: 1.8rem; }
+.content p { font-size: 0.9rem; }
+.subtitle { color: #222; font-size: 1.2rem; font-weight: 700; }
+
+/* Footer: plain gray text, no dark bar */
+.footer {
+  text-align: left;
+  padding: 16px 0;
+  background: none;
+  color: #777;
+  font-size: 0.8rem;
+}
+
+/* Cards for Projects / GuestBook */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.card { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+.tech { display: inline-block; background: #e0f2fe; color: #0369a1; padding: 4px 10px; border-radius: 20px; font-size: 0.85rem; }
+
+.nav-links a:visited { color: #222; }

@@ -1,0 +1,26 @@
+import { Routes, Route } from 'react-router-dom'
+import Contact from "./pages/Contact";
+import Projects from "./pages/Projects";
+import About from "./pages/About";
+import Home from "./pages/Home";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import GuestBook from "./pages/GuestBook";
+
+function App() {
+  return (
+    <div className="container">
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/guestbook" element={<GuestBook />} />
+      </Routes>
+      <Footer />
+    </div>
+  );
+}
+
+export default App;
